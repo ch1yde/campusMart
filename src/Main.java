@@ -1,7 +1,8 @@
+package src;
 import java.sql.Connection;
 import java.sql.SQLException;
 
-/** Starting point of the program: register, log in, then open the Buyer or Seller menu. */
+
 public class Main {
 
     public static void main(String[] args) {
